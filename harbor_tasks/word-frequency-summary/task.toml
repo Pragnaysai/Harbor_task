@@ -1,0 +1,27 @@
+version = "1.0"
+
+[metadata]
+author_name = "Pragnay Sai"
+author_email = "pragnaysai.bodige@gmail.com"
+difficulty = "easy"
+category = "data-processing"
+tags = ["text", "word-count", "sorting"]
+# Estimated time to solve (minutes)
+expert_time_estimate_min = 10.0
+junior_time_estimate_min = 30.0
+
+[verifier]
+# Timeout (seconds)
+timeout_sec = 300
+
+[agent]
+# Timeout (seconds)
+timeout_sec = 1800
+
+[environment]
+# Build timeout (seconds)
+build_timeout_sec = 300
+# Resource limits
+cpus = 2
+memory_mb = 2048
+storage_mb = 10240
